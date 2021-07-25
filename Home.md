@@ -1,7 +1,7 @@
 Welcome to the erekerekjitu.com wiki!
 ![erek erek 2D, buku mimpi 2d bergambar, buku mmpi 3d 4d, erek erek 2d bergambar](https://erekerekjitu.com/wp-content/uploads/2021/06/backgroud-transparant.jpg)
 
-erekerekjitu.com adalah website yang membahas berbagai topik seperti:
+[erekerekjitu.com](https://erekerekjitu.com/) adalah website yang membahas berbagai topik seperti:
 
 * [Buku Mimpi 2D](https://erekerekjitu.com/buku-mimpi-erek-erek-2d-bergambar/)
 * [Buku Mimpi 3D](https://erekerekjitu.com/buku-mimpi-erek-erek-3d-abjad/)
